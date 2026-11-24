@@ -1,5 +1,14 @@
 [![Gatus](.github/assets/logo-with-dark-text.png)](https://gatus.io)
 
+> **This is a fork.** `alma-oss/status-gatus` is a fork of [TwiN/gatus](https://github.com/TwiN/gatus), used by the
+> [status stack](https://github.com/alma-oss/status-stack--k8s). It carries a small set of fixes and features on top of
+> upstream, most of them open as upstream pull requests; the aim is to get them merged there and go back to the upstream
+> image. The fork exists to ship those changes quickly and to test them in real use.
+>
+> - What differs from upstream, and when each change can be dropped: [FORK.md](FORK.md)
+> - Image: `ghcr.io/alma-oss/status-gatus` (the upstream images below do not contain the fork changes)
+> - Everything below this note is the upstream README.
+
 ![test](https://github.com/TwiN/gatus/actions/workflows/test.yml/badge.svg)
 [![Go Report Card](https://goreportcard.com/badge/github.com/TwiN/gatus?)](https://goreportcard.com/report/github.com/TwiN/gatus)
 [![Go version](https://img.shields.io/github/go-mod/go-version/TwiN/gatus.svg)](https://github.com/TwiN/gatus)

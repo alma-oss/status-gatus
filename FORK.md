@@ -72,12 +72,6 @@ upstream synchronization.
 - Test: `config/ui/ui_test.go` (`TestConfig_ValidateAndSetDefaults_RendersButtons`).
 - Removal: Drop after an upstream release includes an equivalent; propose upstream.
 
-## Synchronization
-
-Before merging upstream changes, compare this list with upstream release notes
-and merged pull requests. Remove entries only after the corresponding downstream
-commits have been replaced by upstream equivalents.
-
 ### Bounded counter restore at startup
 
 - Local change: `fix(main): Restore evaluation counters from at most the alert threshold`
@@ -95,10 +89,16 @@ commits have been replaced by upstream equivalents.
 - Behavior: `GET /api/v1/endpoints/statuses` and `GET /api/v1/endpoints/{key}/statuses` set
   `health` on every result and on the endpoint (health of the latest result):
   `HEALTHY` (success, all conditions passed), `HEALTHY_WITH_WARNINGS` (success, at least one
-  failed condition — how the status stack encodes Warning, see open-questions D12) and
+  failed condition — how the status stack encodes Warning) and
   `UNHEALTHY` (failure). Derived at response time, nothing is persisted.
 - Removal: keep; candidate for an upstream proposal once the condition-results push
   (TwiN/gatus#1742) is merged, since the warning state depends on it.
+
+## Synchronization
+
+Before merging upstream changes, compare this list with upstream release notes
+and merged pull requests. Remove entries only after the corresponding downstream
+commits have been replaced by upstream equivalents.
 
 ## Release
 
